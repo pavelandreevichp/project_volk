@@ -6,6 +6,7 @@ import { branches, periods } from './data/mock';
 import { api, ApiError } from './services/api';
 import { formatCompactMoney, formatMoney, formatNumber, formatPercent, metricLabel, percentChange, summarize } from './lib/analytics';
 import type { Decision, DecisionStatus, MetricKey } from './types';
+import { TrendingUp } from 'lucide-react';
 
 type Screen = 'overview' | 'details' | 'decisions';
 type Metric = { key: MetricKey; label: string; value: number; previous: number; change: number | null };
