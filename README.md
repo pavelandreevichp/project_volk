@@ -1,3 +1,8 @@
+> **Для проверки тестового задания:** см. [SUBMISSION.md](SUBMISSION.md) — соответствие п. 5.1 ТЗ и ссылки на все материалы.
+
+- **Демо (сайт):** https://pavelandreevichp.github.io/project_volk/
+- **Доска Miro:** https://miro.com/app/board/uXjVEKFwcZI=/?share_link_id=344294196534
+
 # Голодный волк — MVP
 
 Отдельный web-кабинет Restaurant Growth Intelligence для собственника/управляющего ресторана доставки. Проект подготовлен как исполняемый frontend MVP с воспроизводимыми демонстрационными данными и отделённым API-адаптером.
